@@ -1,0 +1,16 @@
+# Java compiled bytecode
+*.class
+
+# Build output
+out/
+target/
+build/
+
+# IDE metadata
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
