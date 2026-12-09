@@ -1,30 +1,35 @@
 # CDAC Labs
 
-A structured collection of programming laboratory exercises completed during my CDAC learning journey.
+A collection of programming exercises completed during my CDAC learning journey. This repository is intended for learning, revision, and practice.
 
-## Repository overview
+## Languages
 
-This repository currently includes:
-- C++ laboratory exercise archives (Lab 1–3).
-- Java programming exercises organized by lab.
-- Beginner programming concepts including conditionals, loops, arrays, methods, and menu-driven programs.
+- **Java** — fundamentals, control flow, loops, arrays, patterns, methods, and searching.
+- **C++** — laboratory exercises stored in the root-level ZIP archives.
 
-## Structure
+## Repository structure
 
 ```text
 CDAC-Labs/
-├── Lab1/        # Lab images / exercise material
-├── Lab2/        # Java basics and default values
-├── Lab3/        # Java conditionals, switch, methods and menu-driven programs
-├── Lab4/        # Java loops, arrays, patterns and searching
+├── Lab1/
+├── Lab2/
+├── Lab3/
+├── Lab4/
 ├── Cpp Lab1.zip
 ├── Cpp Lab2.zip
-└── Cpp Lab3.zip
+├── Cpp Lab3.zip
+├── .gitignore
+└── README.md
 ```
 
-## Run a Java exercise
+Each lab folder contains the exercises for that lab. Browse the folders to see the available source files.
 
-Install a JDK (Java 17 or compatible), then compile and run an individual source file from its lab folder.
+## Run a Java program
+
+1. Install a JDK (Java 17 or a compatible version).
+2. Open a terminal in the folder containing the source file.
+3. Compile the program using `javac`.
+4. Run the class using `java`.
 
 Example:
 
@@ -34,17 +39,25 @@ javac Factorial.java
 java Factorial
 ```
 
-For a class with a different public class name, use the matching filename.
+The source filename must match the public class name.
 
-## Suggested learning areas
+## Topics practiced
 
-The exercises demonstrate foundational programming practice. Future improvements may include:
-- Input validation and boundary-case handling.
-- JUnit tests for reusable logic.
-- Clear problem statements and expected output examples.
-- Consistent naming and formatting.
-- Separate source code from generated `.class` files.
+- Variables, data types, and operators
+- Conditional statements and switch
+- Loops and nested loops
+- Arrays and basic searching
+- Methods and menu-driven programs
+- Pattern printing
 
-## Notes
+## Future improvements
 
-This is a learning repository rather than a production application. Some folders contain generated Java bytecode and ZIP archives for laboratory material. See each folder for its exercises.
+- Add a short problem statement and sample output for each exercise.
+- Group exercises by topic as the collection grows.
+- Add edge-case handling and input validation.
+- Add unit tests for reusable logic.
+- Keep generated files out of version control.
+
+## Repository note
+
+This is a learning repository, not a production application. The code reflects practice exercises and will be improved as I progress through the course.
